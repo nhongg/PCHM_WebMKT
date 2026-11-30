@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân tích video mạng xã hội</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">S</span><span>social<span class="brand-light">insights</span><small>KHÔNG GIAN VIDEO CỦA BẠN</small></span></div>
+      <p class="side-label">KHÔNG GIAN LÀM VIỆC</p>
+      <a class="nav active" href="#overview"><span>◫</span> Tổng quan</a>
+      <a class="nav" href="#videos"><span>▤</span> Video của bạn</a>
+      <a class="nav" href="#analysis"><span>✦</span> Phân tích AI</a>
+      <div class="side-note"><span class="note-icon">✦</span><strong>Tận dụng từng lượt xem.</strong><p>Biến hiệu quả video thành ý tưởng nội dung tiếp theo.</p></div>
+      <p class="side-footer">BẢNG ĐIỀU KHIỂN CỤC BỘ <span>●</span></p>
+    </aside>
+    <main>
+      <header><div class="breadcrumb">Không gian làm việc <span>/</span> Tổng quan</div><div class="header-right"><span class="live-dot"></span> Không gian của bạn <span class="avatar">S</span></div></header>
+      <div class="content" id="overview">
+        <div class="heading"><div><div class="eyebrow"><span></span> HIỆU QUẢ NỘI DUNG TRONG TẦM TAY</div><h1>Tổng quan video<span>.</span></h1><p>Khám phá nội dung thu hút, tìm hiểu lý do và tạo thêm video hiệu quả.</p></div><button id="sync">↻ &nbsp; Đồng bộ ngay</button></div>
+        <div id="status" class="notice" aria-live="polite">Đang tải bảng điều khiển...</div>
+        <section class="panel setup-panel" id="setup-panel" hidden>
+          <div class="section-title">
+            <div>
+              <div class="eyebrow purple-text">BẮT ĐẦU KẾT NỐI</div>
+              <h2>Hoàn tất cấu hình hệ thống</h2>
+              <p>Điền thông tin trong <code>config.json</code>. Màn hình này chỉ báo trạng thái, không hiển thị khóa bí mật.</p>
+            </div>
+            <span class="pill">AN TOÀN CỤC BỘ</span>
+          </div>
+          <div id="setup-list" class="setup-list"></div>
+        </section>
+        <section class="cards">
+          <article class="card"><div class="card-top">TỔNG SỐ VIDEO <span class="card-icon purple">▶</span></div><strong id="total-videos">—</strong><p>Trên các tài khoản đã kết nối</p></article>
+          <article class="card"><div class="card-top">TỔNG LƯỢT XEM <span class="card-icon blue">◉</span></div><strong id="total-views">—</strong><p>Lượt xem tích lũy khi có dữ liệu</p></article>
+          <article class="card"><div class="card-top">BÌNH LUẬN ĐÃ THU THẬP <span class="card-icon peach">▤</span></div><strong id="total-comments">—</strong><p>Bình luận của người xem đã thu thập</p></article>
+        </section>
+        <section class="panel analysis" id="analysis"><div class="section-title"><div><div class="eyebrow purple-text">✦ &nbsp; ĐƯỢC HỖ TRỢ BỞI GEMINI</div><h2>Phân tích nội dung</h2><p>Ý tưởng dựa trên số liệu và mô tả video của bạn.</p></div><span class="pill">PHÂN TÍCH AI</span></div><div id="analysis-text" class="analysis-text empty">Phân tích sẽ xuất hiện tại đây sau lần đồng bộ thành công đầu tiên.</div><div class="analysis-foot">✦ &nbsp; Gợi ý của AI chỉ là giả thuyết, không đảm bảo kết quả. Bình luận không được gửi đến Gemini.</div></section>
+        <section class="panel" id="videos"><div class="section-title"><div><h2>Hiệu quả video</h2><p>Video được xếp hạng theo lượt xem hiện có.</p></div><span id="video-count" class="pill neutral">0 VIDEO</span></div><div class="table-wrap"><table><thead><tr><th>VIDEO</th><th>NỀN TẢNG</th><th>LƯỢT XEM</th><th>LƯỢT THÍCH</th><th>BÌNH LUẬN</th></tr></thead><tbody id="video-list"><tr><td colspan="5" class="empty-row">Chưa có video. Hoàn tất thiết lập và đồng bộ để bắt đầu.</td></tr></tbody></table></div></section>
+        <footer>Giúp bạn đưa ra quyết định nội dung tốt hơn <span>·</span> Cách tính lượt xem có thể khác nhau giữa các nền tảng.</footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

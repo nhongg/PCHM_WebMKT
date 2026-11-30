@@ -1,0 +1,25 @@
+{
+  "scheduleTime": "09:00",
+  "metaApiVersion": "v27.0",
+  "facebook": {
+    "pageId": "",
+    "pageAccessToken": ""
+  },
+  "instagram": {
+    "accountId": "",
+    "accessToken": ""
+  },
+  "tiktok": {
+    "clientKey": "",
+    "clientSecret": "",
+    "refreshToken": "",
+    "researchClientKey": "",
+    "researchClientSecret": ""
+  },
+  "google": {
+    "spreadsheetId": "",
+    "serviceAccountFile": "",
+    "geminiApiKey": "",
+    "geminiModel": "gemini-2.5-flash"
+  }
+}
